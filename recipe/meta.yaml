@@ -3,7 +3,7 @@
 
 package:
   name: r-distributionutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 808e1525c9efd501d1069a4ff9a81cdca35462cc8d2a9b42d9dafe504eb3ca05
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
